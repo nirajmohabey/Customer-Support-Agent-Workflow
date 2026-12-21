@@ -22,6 +22,12 @@ Each skill lives in its own folder and includes:
 
 Skills are intended to be loaded by your agent/runtime when relevant to the user’s request (e.g. by name or description).
 
+## Research must stay read-only
+
+The YC analyzer separates public evidence gathering from private drafting. Configure the host to run retrieval in an isolated context with read-only public search and fetch tools. Do not give it access to private files, account sessions, message senders or write tools. Pass only reviewed fact records into the drafting context and disable external tools there. If the host cannot isolate these steps, use manual research and reviewed facts only.
+
+The host must require a separate human confirmation for each external send, submission, post or profile change. This repository supplies instructions. The consuming application controls tool access and approval prompts.
+
 ## Using skills
 
 - **YC Company Analyzer**: Ask the agent to analyze a specific YC company, research AI/ML roles at YC startups, or prepare for applications on Work at a Startup. The skill walks through company intelligence, job analysis, and application strategy.
