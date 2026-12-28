@@ -2,6 +2,8 @@
 
 A collection of **agent skills** that extend AI assistants (e.g. Claude, Cursor) with specialized workflows, domain knowledge, and tool integrations. Each skill is a self-contained package with instructions and optional references, scripts, and templates.
 
+The repository name is older than its contents. There is no customer support workflow here. The one skill researches Y Combinator companies for job applications.
+
 **Author:** [Niraj Mohabey](https://github.com/nirajmohabey) — this project was created and is maintained by the owner.
 
 **Repository:** [github.com/nirajmohabey/Customer-Support-Agent-Workflow](https://github.com/nirajmohabey/Customer-Support-Agent-Workflow)
@@ -17,6 +19,7 @@ A collection of **agent skills** that extend AI assistants (e.g. Claude, Cursor)
 Each skill lives in its own folder and includes:
 
 - **`SKILL.md`** (required) — YAML frontmatter (`name`, `description`) plus markdown instructions for when and how to use the skill.
+  Some hosts require the installed folder to match `name`. For those, copy `Skills/YC_Company_Analysis/` to a folder called `yc-company-analyzer`.
 - **`reference/`** (optional) — Docs, templates, and checklists the skill can reference (e.g. job-analysis templates, application templates, data sources).
 - **`scripts/`** (optional) — Executable helpers for repeatable or fragile steps.
 
@@ -37,8 +40,9 @@ The host must require a separate human confirmation for each external send, subm
 1. Add a new folder under `Skills/` (e.g. `Skills/MySkill/`).
 2. Create `SKILL.md` with frontmatter and clear instructions (see `Skills/YC_Company_Analysis/SKILL.md` and its references for the expected format and structure).
 3. Optionally add `reference/`, `scripts/`, or other assets.
-4. Register or configure the skill in your agent environment so it can be selected when relevant.
+4. Run `python -m unittest discover tests` to check the frontmatter and relative links.
+5. Register or configure the skill in your agent environment so it can be selected when relevant.
 
 ## License
 
-Per-skill. See each skill’s folder for any `LICENSE` or terms.
+No license file has been added yet, for the repository or for the skill.
