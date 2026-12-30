@@ -1,8 +1,8 @@
-# Custom Agent Skills
+# Y Combinator company research skill
 
-A collection of **agent skills** that extend AI assistants (e.g. Claude, Cursor) with specialized workflows, domain knowledge, and tool integrations. Each skill is a self-contained package with instructions and optional references, scripts, and templates.
+An **agent skill** for AI assistants such as Claude and Cursor. It researches a Y Combinator company before a job application: funding, founders, product, open roles, and what to say in the application.
 
-The repository name is older than its contents. There is no customer support workflow here. The one skill researches Y Combinator companies for job applications.
+The repository name is older than its contents. There is no customer support workflow here. For one, see [agentic-ai-customer-support-system](https://github.com/nirajmohabey/agentic-ai-customer-support-system).
 
 **Author:** [Niraj Mohabey](https://github.com/nirajmohabey) — this project was created and is maintained by the owner.
 
